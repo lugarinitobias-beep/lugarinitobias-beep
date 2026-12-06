@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Tobias Lugarini 👋
 
-<!--
-**lugarinitobias-beep/lugarinitobias-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Development Student | Python Backend Development
 
-Here are some ideas to get you started:
+I'm a Software Development student at ISET N.º 25 "Beppo Levi", Argentina, currently focusing on Python backend development and software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm the Founder & CEO of Valken Futuristics, where I lead the functional design and development of technology solutions for institutional management, cybersecurity, and digital transformation.
+
+💻 Technical Focus
+
+- Programming: Python, C
+- Backend: FastAPI
+- Databases: PostgreSQL, SQL
+- Tools: Git, GitHub
+- Other interests: Cybersecurity, software testing, AI-assisted development
+
+I work with AI-assisted development workflows to generate, review, test, and iteratively improve software implementations while strengthening my understanding of the underlying technologies.
+
+🚀 Projects
+
+- Valken Suite: A modular technology ecosystem for institutional management and digital transformation.
+- Valken Sentinel: An identity and access management project focused on authentication, permissions, and security.
+- Valken Legislative: A document management solution for legislative institutions.
+
+🎯 Currently Learning
+
+- Python backend development
+- API development and software architecture
+- Database design and SQL
+- Software testing and cybersecurity
+
+📫 Connect with me
+
+- LinkedIn: "Tobias Lugarini" (https://www.linkedin.com/in/lugarini/)
