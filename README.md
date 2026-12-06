@@ -8,7 +8,7 @@ I'm the Founder & CEO of Valken Futuristics, where I lead the functional design 
 
 💻 Technical Focus
 
-- Programming: Python, C
+- Programming: Python
 - Backend: FastAPI
 - Databases: PostgreSQL, SQL
 - Tools: Git, GitHub
